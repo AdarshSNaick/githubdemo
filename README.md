@@ -1,2 +1,2 @@
-This is my first repo to learn git
+This is my first repo to learn git and git hub
 
